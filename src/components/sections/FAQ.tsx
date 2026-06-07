@@ -59,7 +59,7 @@ export function FAQ() {
           transition={{ duration: 0.6 }}
           className="max-w-3xl mx-auto"
         >
-          <Accordion type="single" collapsible className="w-full">
+          <Accordion className="w-full">
             {faqs.map((faq, index) => (
               <AccordionItem key={index} value={`item-${index}`} className="border-border">
                 <AccordionTrigger className="text-left font-heading font-medium text-lg hover:text-secondary transition-colors text-primary py-6">
