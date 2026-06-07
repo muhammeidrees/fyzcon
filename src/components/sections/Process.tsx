@@ -60,9 +60,18 @@ export function Process() {
                 transition={{ duration: 0.5, delay: index * 0.2 }}
                 className="flex flex-col items-center text-center group"
               >
-                <div className="w-20 h-20 md:w-24 md:h-24 rounded-full bg-card border border-border flex items-center justify-center text-xl md:text-2xl font-heading font-medium text-primary mb-6 md:mb-8 shadow-sm group-hover:bg-primary group-hover:text-primary-foreground group-hover:shadow-lg group-hover:border-primary transition-all duration-500">
+                <motion.div 
+                  animate={{ y: [0, -10, 0] }}
+                  transition={{ 
+                    repeat: Infinity, 
+                    duration: 4, 
+                    ease: "easeInOut",
+                    delay: index * 0.4
+                  }}
+                  className="w-20 h-20 md:w-24 md:h-24 rounded-full bg-card border border-border flex items-center justify-center text-xl md:text-2xl font-heading font-medium text-primary mb-6 md:mb-8 shadow-sm group-hover:bg-primary group-hover:text-primary-foreground group-hover:shadow-lg group-hover:border-primary transition-colors duration-500"
+                >
                   {step.number}
-                </div>
+                </motion.div>
                 <h4 className="text-lg md:text-xl font-heading font-medium text-primary mb-3 md:mb-4">{step.title}</h4>
                 <p className="text-muted-foreground text-xs md:text-sm font-light leading-relaxed px-2 md:px-0 max-w-xs">{step.description}</p>
               </motion.div>
