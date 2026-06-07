@@ -45,7 +45,7 @@ export function WhoWeServe() {
                 className="flex items-center justify-center md:justify-start gap-4 px-6 md:px-8 py-4 md:py-5 bg-card border border-border shadow-sm hover:border-border/80 hover:shadow-md transition-all cursor-default group rounded-none w-full md:w-auto"
               >
                 <div className="text-primary group-hover:text-secondary transition-colors">
-                  <Icon size={20} md:size={24} strokeWidth={1.5} className="w-5 h-5 md:w-6 md:h-6" />
+                  <Icon strokeWidth={1.5} className="w-5 h-5 md:w-6 md:h-6" />
                 </div>
                 <span className="font-light text-primary tracking-wide text-sm md:text-base">{audience.name}</span>
               </motion.div>

@@ -73,7 +73,7 @@ export function Services() {
                   
                   <CardHeader className="pb-6 pt-8 md:pt-10 px-6 md:px-8">
                     <div className="mb-6 md:mb-8 text-primary group-hover:scale-110 transition-transform duration-500 origin-left">
-                      <Icon size={32} md:size={36} strokeWidth={1.5} className="w-8 h-8 md:w-9 md:h-9" />
+                      <Icon strokeWidth={1.5} className="w-8 h-8 md:w-9 md:h-9" />
                     </div>
                     <CardTitle className="text-xl md:text-2xl font-heading font-medium text-primary mb-3 md:mb-4 tracking-tight">{service.title}</CardTitle>
                     <CardDescription className="text-sm md:text-base text-muted-foreground leading-relaxed font-light">{service.description}</CardDescription>
