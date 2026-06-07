@@ -33,9 +33,9 @@ const testimonials = [
 
 export function Testimonials() {
   return (
-    <section className="py-32 bg-background border-b border-border overflow-hidden relative">
+    <section className="py-16 md:py-24 lg:py-32 bg-background border-b border-border overflow-hidden relative">
       <div className="container mx-auto px-4 md:px-8 relative z-10">
-        <div className="text-center max-w-2xl mx-auto mb-20">
+        <div className="text-center max-w-2xl mx-auto mb-16 md:mb-20">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -44,11 +44,11 @@ export function Testimonials() {
             className="flex flex-col items-center"
           >
             <div className="flex items-center gap-3 mb-6">
-              <div className="w-12 h-[2px] bg-secondary"></div>
-              <h2 className="text-xs font-semibold tracking-widest text-primary uppercase">Testimonials</h2>
-              <div className="w-12 h-[2px] bg-secondary"></div>
+              <div className="w-8 md:w-12 h-[2px] bg-secondary"></div>
+              <h2 className="text-[10px] md:text-xs font-semibold tracking-widest text-primary uppercase">Testimonials</h2>
+              <div className="w-8 md:w-12 h-[2px] bg-secondary"></div>
             </div>
-            <h3 className="text-4xl md:text-5xl font-heading font-medium text-primary tracking-tight">Trusted by Entrepreneurs</h3>
+            <h3 className="text-3xl md:text-4xl lg:text-5xl font-heading font-medium text-primary tracking-tight">Trusted by Entrepreneurs</h3>
           </motion.div>
         </div>
 
@@ -68,20 +68,20 @@ export function Testimonials() {
           >
             <CarouselContent>
               {testimonials.map((testimonial, index) => (
-                <CarouselItem key={index} className="md:basis-1/2 lg:basis-1/2">
+                <CarouselItem key={index} className="basis-full md:basis-1/2 lg:basis-1/2">
                   <div className="p-2 h-full">
-                    <div className="relative p-10 border border-border bg-card shadow-sm h-full flex flex-col group hover:shadow-md hover:border-border/80 transition-all duration-300">
-                      <Quote className="absolute top-8 right-8 text-muted w-12 h-12 transition-colors duration-300 group-hover:text-primary/10" />
-                      <p className="text-muted-foreground font-light leading-relaxed mb-8 flex-1 relative z-10">
+                    <div className="relative p-8 md:p-10 border border-border bg-card shadow-sm h-full flex flex-col group hover:shadow-md hover:border-border/80 transition-all duration-300">
+                      <Quote className="absolute top-6 right-6 md:top-8 md:right-8 text-muted w-10 h-10 md:w-12 md:h-12 transition-colors duration-300 group-hover:text-primary/10" />
+                      <p className="text-sm md:text-base text-muted-foreground font-light leading-relaxed mb-6 md:mb-8 flex-1 relative z-10">
                         &quot;{testimonial.content}&quot;
                       </p>
-                      <div className="flex items-center gap-5 pt-6 border-t border-border">
-                        <div className="w-12 h-12 bg-primary/5 flex items-center justify-center text-primary font-heading font-medium text-lg rounded-sm group-hover:bg-primary group-hover:text-primary-foreground transition-colors duration-300">
+                      <div className="flex items-center gap-4 md:gap-5 pt-6 border-t border-border mt-auto">
+                        <div className="w-10 h-10 md:w-12 md:h-12 bg-primary/5 flex items-center justify-center text-primary font-heading font-medium text-base md:text-lg rounded-sm group-hover:bg-primary group-hover:text-primary-foreground transition-colors duration-300 shrink-0">
                           {testimonial.initials}
                         </div>
                         <div>
-                          <h5 className="font-heading font-medium text-primary tracking-wide">{testimonial.name}</h5>
-                          <p className="text-xs text-muted-foreground uppercase tracking-widest mt-1">{testimonial.role}</p>
+                          <h5 className="text-sm md:text-base font-heading font-medium text-primary tracking-wide">{testimonial.name}</h5>
+                          <p className="text-[10px] md:text-xs text-muted-foreground uppercase tracking-widest mt-1">{testimonial.role}</p>
                         </div>
                       </div>
                     </div>
@@ -89,7 +89,7 @@ export function Testimonials() {
                 </CarouselItem>
               ))}
             </CarouselContent>
-            <div className="flex justify-center mt-12 gap-4">
+            <div className="flex justify-center mt-8 md:mt-12 gap-4">
               <CarouselPrevious className="static transform-none bg-card border-border hover:bg-muted hover:text-primary" />
               <CarouselNext className="static transform-none bg-card border-border hover:bg-muted hover:text-primary" />
             </div>

@@ -3,12 +3,12 @@ import { FaFacebook, FaInstagram, FaLinkedin, FaTwitter } from "react-icons/fa"
 
 export function Footer() {
   return (
-    <footer className="bg-primary text-white py-16 md:py-24 border-t-4 border-secondary relative overflow-hidden">
+    <footer className="bg-primary text-white py-16 md:py-24 lg:py-32 border-t-4 border-secondary relative overflow-hidden">
       <div className="absolute top-0 right-0 w-1/2 h-full bg-white/5 skew-x-12 translate-x-1/2 opacity-20 pointer-events-none" />
       
       <div className="container mx-auto px-4 md:px-8 relative z-10">
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-12 md:gap-16">
-          <div className="col-span-1 md:col-span-1">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-12 md:gap-16">
+          <div className="col-span-1 sm:col-span-2 lg:col-span-1">
             <Link href="/" className="flex items-center gap-3 mb-6 group">
               <div className="h-10 w-10 rounded-sm bg-secondary flex items-center justify-center text-primary font-heading font-medium text-2xl">
                 F
@@ -17,7 +17,7 @@ export function Footer() {
                 FYZCON
               </span>
             </Link>
-            <p className="text-white/60 mb-8 font-light leading-relaxed text-sm">
+            <p className="text-white/60 mb-8 font-light leading-relaxed text-sm md:text-base max-w-sm">
               Strategic financial solutions for ambitious businesses, startups, and professionals. Architecting financial excellence globally.
             </p>
             <div className="flex items-center gap-5 text-white/60">
@@ -29,8 +29,8 @@ export function Footer() {
           </div>
 
           <div>
-            <h3 className="font-heading font-semibold text-lg mb-6 text-secondary uppercase tracking-widest text-sm">Expertise</h3>
-            <ul className="space-y-4 font-light text-sm">
+            <h3 className="font-heading font-semibold mb-6 text-secondary uppercase tracking-widest text-xs md:text-sm">Expertise</h3>
+            <ul className="space-y-4 font-light text-sm md:text-base">
               <li><Link href="#" className="text-white/70 hover:text-white transition-colors flex items-center gap-2"><span className="w-1.5 h-1.5 bg-secondary rounded-full opacity-0 -ml-3 transition-all"></span> Tax & Compliance</Link></li>
               <li><Link href="#" className="text-white/70 hover:text-white transition-colors flex items-center gap-2"><span className="w-1.5 h-1.5 bg-secondary rounded-full opacity-0 -ml-3 transition-all"></span> Entity Formation</Link></li>
               <li><Link href="#" className="text-white/70 hover:text-white transition-colors flex items-center gap-2"><span className="w-1.5 h-1.5 bg-secondary rounded-full opacity-0 -ml-3 transition-all"></span> Virtual CFO</Link></li>
@@ -39,8 +39,8 @@ export function Footer() {
           </div>
 
           <div>
-            <h3 className="font-heading font-semibold text-lg mb-6 text-secondary uppercase tracking-widest text-sm">Firm</h3>
-            <ul className="space-y-4 font-light text-sm">
+            <h3 className="font-heading font-semibold mb-6 text-secondary uppercase tracking-widest text-xs md:text-sm">Firm</h3>
+            <ul className="space-y-4 font-light text-sm md:text-base">
               <li><Link href="#about" className="text-white/70 hover:text-white transition-colors">Corporate Profile</Link></li>
               <li><Link href="#process" className="text-white/70 hover:text-white transition-colors">Methodology</Link></li>
               <li><Link href="#blog" className="text-white/70 hover:text-white transition-colors">Insights</Link></li>
@@ -49,8 +49,8 @@ export function Footer() {
           </div>
 
           <div>
-            <h3 className="font-heading font-semibold text-lg mb-6 text-secondary uppercase tracking-widest text-sm">Global Office</h3>
-            <address className="not-italic text-white/70 space-y-4 font-light text-sm leading-relaxed">
+            <h3 className="font-heading font-semibold mb-6 text-secondary uppercase tracking-widest text-xs md:text-sm">Global Office</h3>
+            <address className="not-italic text-white/70 space-y-4 font-light text-sm md:text-base leading-relaxed">
               <p>Temple Road<br />Aluva<br />Ernakulam, Kerala</p>
               <p className="pt-2">
                 <a href="mailto:admin@fyzcon.com" className="hover:text-white transition-colors text-secondary">
@@ -61,9 +61,9 @@ export function Footer() {
           </div>
         </div>
 
-        <div className="border-t border-white/10 mt-16 pt-8 flex flex-col md:flex-row items-center justify-between text-xs text-white/50 gap-4 font-light tracking-wide">
+        <div className="border-t border-white/10 mt-12 md:mt-16 pt-8 flex flex-col md:flex-row items-center justify-between text-xs md:text-sm text-white/50 gap-4 font-light tracking-wide text-center md:text-left">
           <p>© {new Date().getFullYear()} FYZCON. All rights reserved.</p>
-          <div className="flex items-center gap-8">
+          <div className="flex items-center justify-center flex-wrap gap-4 md:gap-8">
             <Link href="#" className="hover:text-white transition-colors">Privacy Policy</Link>
             <Link href="#" className="hover:text-white transition-colors">Terms of Service</Link>
           </div>

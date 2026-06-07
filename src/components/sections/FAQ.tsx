@@ -33,9 +33,9 @@ const faqs = [
 
 export function FAQ() {
   return (
-    <section id="faq" className="py-32 bg-background border-b border-border">
+    <section id="faq" className="py-16 md:py-24 lg:py-32 bg-background border-b border-border">
       <div className="container mx-auto px-4 md:px-8">
-        <div className="text-center max-w-2xl mx-auto mb-20">
+        <div className="text-center max-w-2xl mx-auto mb-16 md:mb-20">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -44,11 +44,11 @@ export function FAQ() {
             className="flex flex-col items-center"
           >
             <div className="flex items-center gap-3 mb-6">
-              <div className="w-12 h-[2px] bg-secondary"></div>
-              <h2 className="text-xs font-semibold tracking-widest text-primary uppercase">FAQ</h2>
-              <div className="w-12 h-[2px] bg-secondary"></div>
+              <div className="w-8 md:w-12 h-[2px] bg-secondary"></div>
+              <h2 className="text-[10px] md:text-xs font-semibold tracking-[0.2em] text-primary uppercase">FAQ</h2>
+              <div className="w-8 md:w-12 h-[2px] bg-secondary"></div>
             </div>
-            <h3 className="text-4xl md:text-5xl font-heading font-medium text-primary tracking-tight">Common Questions</h3>
+            <h3 className="text-3xl md:text-4xl lg:text-5xl font-heading font-medium text-primary tracking-tight">Common Questions</h3>
           </motion.div>
         </div>
 
@@ -62,10 +62,10 @@ export function FAQ() {
           <Accordion className="w-full">
             {faqs.map((faq, index) => (
               <AccordionItem key={index} value={`item-${index}`} className="border-border">
-                <AccordionTrigger className="text-left font-heading font-medium text-lg hover:text-secondary transition-colors text-primary py-6">
+                <AccordionTrigger className="text-left font-heading font-medium text-base md:text-lg hover:text-secondary transition-colors text-primary py-5 md:py-6">
                   {faq.question}
                 </AccordionTrigger>
-                <AccordionContent className="text-muted-foreground leading-relaxed text-base font-light pb-6">
+                <AccordionContent className="text-muted-foreground leading-relaxed text-sm md:text-base font-light pb-5 md:pb-6">
                   {faq.answer}
                 </AccordionContent>
               </AccordionItem>

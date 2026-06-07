@@ -27,9 +27,9 @@ const steps = [
 
 export function Process() {
   return (
-    <section id="process" className="py-32 bg-background border-b border-border">
+    <section id="process" className="py-16 md:py-24 lg:py-32 bg-background border-b border-border">
       <div className="container mx-auto px-4 md:px-8">
-        <div className="text-center max-w-2xl mx-auto mb-20">
+        <div className="text-center max-w-2xl mx-auto mb-16 md:mb-20">
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             whileInView={{ opacity: 1, y: 0 }}
@@ -38,11 +38,11 @@ export function Process() {
             className="flex flex-col items-center"
           >
             <div className="flex items-center gap-3 mb-6">
-              <div className="w-12 h-[2px] bg-secondary"></div>
-              <h2 className="text-xs font-semibold tracking-[0.2em] text-primary uppercase">Methodology</h2>
-              <div className="w-12 h-[2px] bg-secondary"></div>
+              <div className="w-8 md:w-12 h-[2px] bg-secondary"></div>
+              <h2 className="text-[10px] md:text-xs font-semibold tracking-[0.2em] text-primary uppercase">Methodology</h2>
+              <div className="w-8 md:w-12 h-[2px] bg-secondary"></div>
             </div>
-            <h3 className="text-4xl md:text-5xl font-heading font-medium text-primary tracking-tight">Our Process</h3>
+            <h3 className="text-3xl md:text-4xl lg:text-5xl font-heading font-medium text-primary tracking-tight">Our Process</h3>
           </motion.div>
         </div>
 
@@ -50,7 +50,7 @@ export function Process() {
           {/* Timeline Line */}
           <div className="hidden md:block absolute top-[45px] left-0 w-full h-[1px] bg-border z-0" />
 
-          <div className="grid md:grid-cols-4 gap-12 md:gap-8 relative z-10">
+          <div className="grid grid-cols-1 md:grid-cols-4 gap-12 md:gap-8 relative z-10">
             {steps.map((step, index) => (
               <motion.div
                 key={step.number}
@@ -60,11 +60,11 @@ export function Process() {
                 transition={{ duration: 0.5, delay: index * 0.2 }}
                 className="flex flex-col items-center text-center group"
               >
-                <div className="w-24 h-24 rounded-full bg-card border border-border flex items-center justify-center text-2xl font-heading font-medium text-primary mb-8 shadow-sm group-hover:bg-primary group-hover:text-primary-foreground group-hover:shadow-lg group-hover:border-primary transition-all duration-500">
+                <div className="w-20 h-20 md:w-24 md:h-24 rounded-full bg-card border border-border flex items-center justify-center text-xl md:text-2xl font-heading font-medium text-primary mb-6 md:mb-8 shadow-sm group-hover:bg-primary group-hover:text-primary-foreground group-hover:shadow-lg group-hover:border-primary transition-all duration-500">
                   {step.number}
                 </div>
-                <h4 className="text-xl font-heading font-medium text-primary mb-4">{step.title}</h4>
-                <p className="text-muted-foreground text-sm font-light leading-relaxed px-2">{step.description}</p>
+                <h4 className="text-lg md:text-xl font-heading font-medium text-primary mb-3 md:mb-4">{step.title}</h4>
+                <p className="text-muted-foreground text-xs md:text-sm font-light leading-relaxed px-2 md:px-0 max-w-xs">{step.description}</p>
               </motion.div>
             ))}
           </div>

@@ -92,6 +92,7 @@
   }
   html {
     @apply font-sans;
+    scroll-behavior: smooth;
   }
   ::selection {
     @apply bg-secondary text-primary;
