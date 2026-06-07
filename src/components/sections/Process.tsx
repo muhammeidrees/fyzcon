@@ -1,5 +1,6 @@
 "use client"
 
+import * as React from "react"
 import { motion } from "framer-motion"
 
 const steps = [
@@ -26,6 +27,16 @@ const steps = [
 ]
 
 export function Process() {
+  const [activeStep, setActiveStep] = React.useState(0)
+
+  React.useEffect(() => {
+    const interval = setInterval(() => {
+      setActiveStep((prev) => (prev + 1) % steps.length)
+    }, 2500) // Change active step every 2.5 seconds
+
+    return () => clearInterval(interval)
+  }, [])
+
   return (
     <section id="process" className="py-16 md:py-24 lg:py-32 bg-background border-b border-border">
       <div className="container mx-auto px-4 md:px-8">
@@ -58,20 +69,18 @@ export function Process() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: index * 0.2 }}
-                className="flex flex-col items-center text-center group"
+                className="flex flex-col items-center text-center cursor-pointer"
+                onMouseEnter={() => setActiveStep(index)}
               >
-                <motion.div 
-                  animate={{ y: [0, -10, 0] }}
-                  transition={{ 
-                    repeat: Infinity, 
-                    duration: 4, 
-                    ease: "easeInOut",
-                    delay: index * 0.4
-                  }}
-                  className="w-20 h-20 md:w-24 md:h-24 rounded-full bg-card border border-border flex items-center justify-center text-xl md:text-2xl font-heading font-medium text-primary mb-6 md:mb-8 shadow-sm group-hover:bg-primary group-hover:text-primary-foreground group-hover:shadow-lg group-hover:border-primary transition-colors duration-500"
+                <div 
+                  className={`w-20 h-20 md:w-24 md:h-24 rounded-full flex items-center justify-center text-xl md:text-2xl font-heading font-medium mb-6 md:mb-8 transition-all duration-500 border ${
+                    activeStep === index 
+                      ? "bg-primary text-primary-foreground border-primary shadow-lg scale-110" 
+                      : "bg-card text-primary border-border shadow-sm"
+                  }`}
                 >
                   {step.number}
-                </motion.div>
+                </div>
                 <h4 className="text-lg md:text-xl font-heading font-medium text-primary mb-3 md:mb-4">{step.title}</h4>
                 <p className="text-muted-foreground text-xs md:text-sm font-light leading-relaxed px-2 md:px-0 max-w-xs">{step.description}</p>
               </motion.div>
